@@ -1,0 +1,20 @@
+{
+  "name": "multi-threading_demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "p-queue": "^9.0.1",
+    "piscina": "^5.1.4",
+    "poolifier": "^5.1.7",
+    "prom-client": "^15.1.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-file-processor",
+  "version": "1.0.0",
+  "description": "CSV to JSON File Processor - NodeJS Internals Crash Course Day 9",
+  "main": "processor.js",
+  "scripts": {
+    "generate": "node generate-csv.js",
+    "process": "node processor.js sample-data.csv output.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "streams",
+    "csv",
+    "json"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}

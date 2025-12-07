@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-cli-tool",
+  "version": "1.0.0",
+  "description": "CLI Todo App - NodeJS Internals Crash Course Day 8",
+  "main": "todo.js",
+  "scripts": {
+    "start": "node todo.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "todo"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "yargs": "^17.7.2"
+  }
+}
